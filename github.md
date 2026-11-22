@@ -12,7 +12,10 @@ Applies when filing, refining, labelling, or closing an issue, grooming a backlo
 ## What an issue says
 
 - **The title names the thing and the gap,** specific enough to triage from the list alone.
-- **The body lets someone start cold.** A bug gives the steps, what was expected, and what happened. Anything else gives the goal, the current state with paths, the scope, and when it is done.
+- **The body lets someone start cold, and holds only what they would not find on their own.** A bug gives the steps, what was expected, and what happened. Anything else gives the goal, the files where the work starts, the scope, and how to tell it is done.
+- **A fact about the code goes in only where it constrains the solution and the named files do not show it.** Whatever a reader can look up is named by its path and left there.
+- **Nothing is said twice.** The goal adds the reason or the larger aim to the title, not the title again. "Done" says how to verify the result, not that the scope was carried out. A requirement every change in the repository already meets is left out.
+- **A settled decision is stated with the one reason that keeps it from being reopened.** The research and the rejected options go in a comment.
 - **A decision nobody has made is listed under "Open questions",** each with a recommended answer, never buried in prose.
 - **The body reads as currently true.** A fact that drifted is corrected in place, with no comment and no dated note: the edit history keeps the old text. A judgement or a question is a comment.
 
