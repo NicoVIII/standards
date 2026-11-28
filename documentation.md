@@ -31,10 +31,20 @@ Applies when deciding where a piece of knowledge gets written down, when writing
 - **A record is read when its area is touched, never loaded as a standing instruction.** The `AGENTS.md` of the part it governs states the current rule and links to it.
 - **A settled decision is not reargued in review.** Disagreement is a proposed record that supersedes it.
 
+## Diagrams
+
+- **Draw a diagram where the reader has to hold a structure in their head: a flow, a sequence, states and their transitions, or how parts connect.** A list or a table stays text.
+- **A diagram is Mermaid in a fenced code block,** never ASCII art or a binary image, so it diffs and is reviewed like text. Where docs are built into a site, the first diagram also turns on the site's Mermaid rendering and checks that it renders.
+- **The text stays complete without the diagram.** The diagram shows what the prose says, so a reader who cannot see it loses nothing.
+- **Every diagram sets `accTitle` and `accDescr`,** the alternative text a screen reader announces.
+- **Labels carry the meaning, never color alone, and a diagram sets no colors of its own.** The renderer's theme decides, so it reads in light and dark mode.
+- **One diagram shows one thing.** Past about a dozen nodes it is split.
+
 ## Checking docs against the code
 
 - **A claim counts as checked once it was looked up:** the path exists, the command ran, the code does what the text says.
 - **A setup or run instruction that fails is a defect, not a nit.**
+- **Every node and edge of a diagram is a claim,** checked like a sentence of the text.
 - **A record's context and decision are history and never drift.** Its consequences do, wherever they state an obligation that still holds.
 
 ## Not settled — raise the trade-off, leave the call to the maintainer
