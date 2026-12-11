@@ -39,7 +39,8 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 
 ## Default branch
 
-- **A public repository protects its default branch from version 1.0 on,** with a ruleset and no bypass actors: changes arrive by pull request, force pushes and deletion are blocked, and the CI job that runs `just check` is a required status check on an up-to-date branch.
+- **A public repository blocks force pushes to its default branch and its deletion,** whatever its version, with a ruleset and no bypass actors.
+- **From version 1.0 on, that ruleset also requires pull requests,** with the CI job that runs `just check` as a required status check on an up-to-date branch.
 - **No approval is required while the maintainer works alone.** An approval only a bypass can satisfy records a review that never happened.
 - **The required job's name stays stable across tool versions.** A name built from matrix values renames the check on every toolchain bump, and pull requests then wait on a check that no longer runs.
 - **Merged branches are deleted automatically.**
