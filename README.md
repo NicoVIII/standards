@@ -33,6 +33,7 @@ Checking a change, and what is known about how sessions find a standard, is in [
 - Write only what departs from what a capable reader does unprompted.
 - Each rule has one home. Don't restate another standard.
 - A rule that is not settled goes under a heading that says so, phrased as a trade-off to raise, not a choice to make.
+- A rule on trial goes under a heading that marks it as an experiment and links the issue deciding it. It is followed as written. The issue says what would keep, change or drop it, and closes with the marker removed, the rule rewritten, or the rule deleted.
 - No reference only the maintainer can resolve.
 - A standard depends on no project: no link into one, and no rule that needs one to be understood. Projects point here, never the other way.
 

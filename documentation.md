@@ -11,6 +11,14 @@ Applies when deciding where a piece of knowledge gets written down, when writing
 - **`AGENTS.md` is loaded every session, so it holds only what an agent would get wrong.** A rule earns its line if working in that directory without it would likely do damage and no check enforces it. The file is owed once one rule does. It keeps one sentence of why and links to the rest, and its links say when to read the target. It repeats nothing from `CONTRIBUTING.md`.
 - **A rule that a check enforces shrinks to naming the check.**
 
+## README badges — experiment ([#10](https://github.com/NicoVIII/standards/issues/10))
+
+- **Only a public library or a public released application carries badges.** Every other repository carries none.
+- **A library carries the registry version of each package it publishes.** In a repository of several packages, each package's own README carries its badge, because that is the README the registry renders. The root README may list them all.
+- **A released application carries its latest GitHub release and that release's date.**
+- **No badge for CI status, licence or last commit.** The repository page already shows each of them beside the README. CI status also serves contributors, not users.
+- **Badges come from shields.io in `flat-square` style. They sit directly under the title, and each links to what it reports.**
+
 ## Where knowledge lives
 
 - **One home per fact.** Every other place that needs it links there. The same knowledge never appears twice at full length.
