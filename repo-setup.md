@@ -1,6 +1,6 @@
 # Repository setup
 
-Applies when creating a repository or changing its tooling: task runner, hooks, CI, devcontainer, dependency updates, releases, licence.
+Applies when creating a repository or changing its tooling: task runner, hooks, CI, devcontainer, dependency updates, releases, branch protection, licence.
 
 ## One gate
 
@@ -37,6 +37,13 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 - **`CHANGELOG.md` opens with an `Unreleased` section.** A user-visible change adds its line there in the same commit. Internals, refactors, and dependency bumps add none.
 - **The version is declared in exactly one file.**
 - **A release is a tag, pushed by hand.** CI checks the tag against the declared version and the changelog section, publishes, and writes the release notes from that section.
+
+## Default branch
+
+- **A public repository protects its default branch from version 1.0 on,** with a ruleset and no bypass actors: changes arrive by pull request, force pushes and deletion are blocked, and the CI job that runs `just check` is a required status check on an up-to-date branch.
+- **No approval is required while the maintainer works alone.** An approval only a bypass can satisfy records a review that never happened.
+- **The required job's name stays stable across tool versions.** A name built from matrix values renames the check on every toolchain bump, and pull requests then wait on a check that no longer runs.
+- **Merged branches are deleted automatically.**
 
 ## Licence
 
