@@ -15,6 +15,7 @@ Only in a repository that fits:
 
 - [`github.md`](github.md) — hosted on GitHub: issues, labels, relations, milestones
 - [`server-backend.md`](server-backend.md) — has a server backend: its contexts, use cases, contract, schema, migrations
+- [`library.md`](library.md) — publishes a package others depend on: which versions it supports, and when that range moves
 
 ## Using them in a repository
 
