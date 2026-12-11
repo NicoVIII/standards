@@ -9,7 +9,7 @@ In every repository:
 - [`testing.md`](testing.md) — which tests exist, what they assert, where they live
 - [`commit-messages.md`](commit-messages.md) — what a commit message explains, and the prefixes it does not use
 - [`repo-setup.md`](repo-setup.md) — task runner, hooks, CI, devcontainer, dependency updates, releases
-- [`documentation.md`](documentation.md) — where knowledge is written down, and what a decision record holds
+- [`documentation.md`](documentation.md) — where knowledge is written down, what a changelog entry holds, and what a decision record holds
 
 Only in a repository that fits:
 

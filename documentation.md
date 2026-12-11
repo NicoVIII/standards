@@ -1,6 +1,6 @@
 # Documentation
 
-Applies when deciding where a piece of knowledge gets written down, when writing or reviewing a README, a `CONTRIBUTING.md`, an `AGENTS.md`, a decision record, or developer docs, and when checking docs against the code.
+Applies when deciding where a piece of knowledge gets written down, when writing or reviewing a README, a `CONTRIBUTING.md`, an `AGENTS.md`, a changelog entry, a decision record, or developer docs, and when checking docs against the code.
 
 ## Entry points
 
@@ -17,6 +17,12 @@ Applies when deciding where a piece of knowledge gets written down, when writing
 - **A decision goes in a decision record** when it had real alternatives and is expensive to reverse or likely to be questioned again. A convention nobody contested gets none.
 - **Goals and non-goals live in `docs/vision.md`.** A repository without one states them in its README.
 - **The why of one change goes in its commit message.**
+
+## Changelog
+
+- **`CHANGELOG.md` follows [Keep a Changelog](https://keepachangelog.com/) and opens with an `Unreleased` section.** A user-visible change adds its line there in the same commit. Internals, refactors, and dependency bumps add none, except a bump that raises a library's lower bound on a platform or a dependency ([`library.md`](library.md#supported-range)).
+- **A changelog entry is written by hand, for the people who use what is released:** what changed for them, not how it was done. It is never generated from commit messages.
+- **A release with a breaking change that its users have to act on carries a migration guide in its changelog section:** the steps from the previous version, in the order they are taken.
 
 ## Decision records
 

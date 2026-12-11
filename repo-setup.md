@@ -34,9 +34,6 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 
 ## Releases
 
-- **`CHANGELOG.md` follows [Keep a Changelog](https://keepachangelog.com/) and opens with an `Unreleased` section.** A user-visible change adds its line there in the same commit. Internals, refactors, and dependency bumps add none, except a bump that raises a library's [supported range](library.md#supported-range).
-- **A changelog entry is written by hand, for the people who use what is released:** what changed for them, not how it was done. It is never generated from commit messages.
-- **A release with a breaking change that its users have to act on carries a migration guide in its changelog section:** the steps from the previous version, in the order they are taken.
 - **The version is declared in exactly one file.**
 - **A release is a tag, pushed by hand.** CI checks the tag against the declared version and the changelog section, publishes, and writes the release notes from that section.
 
