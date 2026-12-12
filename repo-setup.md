@@ -1,6 +1,6 @@
 # Repository setup
 
-Applies when creating a repository or changing its tooling: task runner, hooks, CI, devcontainer, dependency updates, releases, branch protection, security settings, licence.
+Applies when creating a repository or changing its tooling: task runner, hooks, CI, devcontainer, dependency updates, releases, branch protection, security settings, licence, description.
 
 ## One gate
 
@@ -54,6 +54,12 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 - **A public repository has private vulnerability reporting, secret scanning and push protection enabled.**
 - **Its security policy is the shared `SECURITY.md` of [`NicoVIII/.github`](https://github.com/NicoVIII/.github),** which GitHub shows for every repository without one of its own. A repository carries its own only where its policy departs from the shared one.
 - **A security policy says that one person maintains the repository, that reports go through private vulnerability reporting, and what response to expect.** It promises no more than one person keeps.
+
+## Description
+
+- **Every repository has a GitHub description: the README's opening sentence, cut to one line.** It says what the repository is or does for someone who has never seen it, and starts with neither "This project" nor "This repository".
+- **An experiment or a repository no longer maintained says so in its description.**
+- **A repository with a site or published docs links it in the website field.**
 
 ## Licence
 
