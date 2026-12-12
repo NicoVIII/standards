@@ -1,6 +1,6 @@
 # Repository setup
 
-Applies when creating a repository or changing its tooling: task runner, hooks, CI, devcontainer, dependency updates, releases, branch protection, licence.
+Applies when creating a repository or changing its tooling: task runner, hooks, CI, devcontainer, dependency updates, releases, branch protection, security settings, licence.
 
 ## One gate
 
@@ -22,11 +22,14 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 - **Dependabot watches every ecosystem the repository has,** its GitHub Actions and its devcontainer features included.
 - **Each ecosystem groups its minor and patch updates.** Majors stay ungrouped, one pull request each. Weekly.
 - **Packages that only work at matching versions get a group of their own,** majors included.
+- **Every ecosystem waits 7 days before proposing a version** (`cooldown` with `default-days: 7`), so that a compromised release has time to be noticed.
+- **Dependabot alerts and security updates are enabled,** so that the fix for a known vulnerability skips the cooldown.
 - **A bump lands on green CI only where the test suite exercises what was bumped.** Anything else is verified by hand first.
 
 ## Workflows
 
 - **A workflow declares the least `permissions` it needs.**
+- **An action is referenced by its full commit SHA, with its version in a trailing comment.** A tag can be moved to other code.
 - **A job that pull requests trigger holds no write permission.** What publishes runs in a job of its own, on pushes to the default branch or of a release tag only.
 
 ## Agent instructions
@@ -46,11 +49,16 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 - **The required job's name stays stable across tool versions.** A name built from matrix values renames the check on every toolchain bump, and pull requests then wait on a check that no longer runs.
 - **Merged branches are deleted automatically.**
 
+## Security
+
+- **A public repository has private vulnerability reporting, secret scanning and push protection enabled.**
+- **Its security policy is the shared `SECURITY.md` of [`NicoVIII/.github`](https://github.com/NicoVIII/.github),** which GitHub shows for every repository without one of its own. A repository carries its own only where its policy departs from the shared one.
+- **A security policy says that one person maintains the repository, that reports go through private vulnerability reporting, and what response to expect.** It promises no more than one person keeps.
+
 ## Licence
 
 - **A public repository carries the MIT licence.**
 
 ## Not settled — raise the trade-off, leave the call to the maintainer
 
-- **Pinning actions to commit SHAs** instead of tags. Dependabot maintains either.
 - **Where a project's own skills live:** `.claude/skills/`, or `.agents/skills/` with a symlink from it.

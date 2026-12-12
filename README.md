@@ -8,7 +8,7 @@ In every repository:
 - [`code-style.md`](code-style.md) — reuse, failures, the shape of functions and files, comments
 - [`testing.md`](testing.md) — which tests exist, what they assert, where they live
 - [`commit-messages.md`](commit-messages.md) — what a commit message explains, and the prefixes it does not use
-- [`repo-setup.md`](repo-setup.md) — task runner, hooks, CI, devcontainer, dependency updates, releases
+- [`repo-setup.md`](repo-setup.md) — task runner, hooks, CI, devcontainer, dependency updates, releases, security settings
 - [`documentation.md`](documentation.md) — where knowledge is written down, what a changelog entry holds, and what a decision record holds
 
 Only in a repository that fits:
