@@ -39,7 +39,7 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 ## Releases
 
 - **The version is declared in exactly one file.**
-- **A release is a tag, pushed by hand.** CI checks the tag against the declared version and the changelog section, publishes, and writes the release notes from that section.
+- **A release is a tag, pushed only on the maintainer's explicit go-ahead for that version,** never by automation. CI checks the tag against the declared version and the changelog section, publishes, and writes the release notes from that section.
 
 ## Default branch
 
