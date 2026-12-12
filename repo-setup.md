@@ -20,7 +20,8 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 ## Dependency updates
 
 - **Dependabot watches every ecosystem the repository has,** its GitHub Actions and its devcontainer features included.
-- **Each ecosystem gets two groups:** minor and patch updates together, major updates apart. Weekly.
+- **Each ecosystem groups its minor and patch updates.** Majors stay ungrouped, one pull request each. Weekly.
+- **Packages that only work at matching versions get a group of their own,** majors included.
 - **A bump lands on green CI only where the test suite exercises what was bumped.** Anything else is verified by hand first.
 
 ## Workflows
