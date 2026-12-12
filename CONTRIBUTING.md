@@ -23,3 +23,8 @@ A change to a standard, to an index line naming one, or to a skill that points a
 
 - **The schema and migration rules sit in `server-backend.md`** because only backends have had databases so far. The day a project without a backend gets a database, they become a standard of their own.
 - **Rules are harvested from practice that held:** tcg-card-collector's `AGENTS.md` files, `.claude/skills/` and `docs/decisions/`, and the other repositories under [NicoVIII](https://github.com/NicoVIII?tab=repositories).
+
+## Landing a change
+
+- **The maintainer merges to `main`; anyone else opens a pull request.**
+- **A project picks a change up by moving its pin** ([README § Using them in a repository](README.md#using-them-in-a-repository)). Nothing reaches it before.
