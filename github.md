@@ -22,6 +22,12 @@ Applies when filing, refining, labelling, or closing an issue, grooming a backlo
 ## Labels
 
 - **Every issue carries exactly one type label:** `bug` for observed wrong behaviour, `enhancement` for a new capability, `foundation` for enabler work — developer experience, code quality, de-risking other work — and `question` for a decision to make or something to work out, with nothing to implement yet.
+- **Other labels say where the work lands, never its type.** Their description starts with `Scope:`, and the repository's `AGENTS.md` says which type carries them.
+
+## Foundation scopes — experiment ([#15](https://github.com/NicoVIII/standards/issues/15))
+
+- **A `foundation` issue carries exactly one scope label:** `tooling` for what `repo-setup.md` covers, `documentation` for `documentation.md`, `code-quality` for `code-style.md` and `architecture.md`, `testing` for `testing.md`, and `security` for hardening and supply chain, whichever standard covers it.
+- **Where two fit, the scope is the one whose check would catch the gap.**
 
 ## Relations
 
