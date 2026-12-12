@@ -4,7 +4,7 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 
 ## One gate
 
-- **`just` is the task runner, and `just check` runs every check the repository has.**
+- **Once a repository has a check, `just` is the task runner, and `just check` runs every check it has.**
 - **Hooks and CI call `just` recipes and nothing else.** A new check is added to the `justfile`, never to a workflow or to the hook configuration.
 - **lefthook runs the pre-commit hook.** It runs only the checks the staged paths need, so a commit that touches no code stays instant.
 
