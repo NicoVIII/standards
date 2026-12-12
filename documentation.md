@@ -21,8 +21,7 @@ Applies when deciding where a piece of knowledge gets written down, when writing
 
 ## Where knowledge lives
 
-- **One home per fact.** Every other place that needs it links there. The same knowledge never appears twice at full length.
-- **Where a link will not do, the copy is generated from its home, and the check suite fails when it is stale.** A copy kept by hand is not allowed.
+- **One home per fact.** Every other place that needs it links there or, where a link will not do, carries a copy generated from that home, and the check suite fails when the copy is stale. Nothing restates the fact at full length by hand.
 - **A decision goes in a decision record** when it had real alternatives and is expensive to reverse or likely to be questioned again. A convention nobody contested gets none.
 - **Goals and non-goals live in `docs/vision.md`.** A repository without one states them in its README.
 - **The why of one change goes in its commit message.**
