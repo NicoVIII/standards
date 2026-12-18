@@ -8,6 +8,7 @@ Applies when designing, changing, or reviewing module structure, domain types, b
 - **Organise by feature slice, never by layer.** The core/shell split sits inside each slice.
 - **Make illegal states unrepresentable.** Use sum types wherever a boolean flag, an optional field, or a string would encode an invariant the type system can hold.
 - **Parse, don't validate.** Check once at the boundary into a type that is correct by construction. Nothing downstream validates again.
+- **Enforce each invariant on the narrowest type whose own data decides it and that it holds for wherever the type is used.** An invariant that holds only in one context belongs to the type that models that context.
 - **Newtypes over primitives for domain values**, opaque where the language allows.
 - **Errors are values.** Expected failures are result types, propagated and never unwrapped and rethrown. Exceptions are for what the program cannot continue from. Where a dependency throws, map it to a value once, at that boundary.
 - **A dependency's own type safety gates adopting it.** A loosely typed one is wrapped in a typed adapter in the shell.
