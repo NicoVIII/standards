@@ -11,7 +11,7 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 ## Toolchain
 
 - **Every tool version is stated in exactly one place.** A tool that one of the repository's package managers installs is pinned through that manager. Every other tool is pinned in `devcontainer.json`, to the exact patch version.
-- **CI takes its tool versions from those same places.** No workflow states a version of its own.
+- **CI takes its tool versions from those same places.** No workflow states a version of its own, except where an action runs its tool at a version only its own input can set: the workflow states it once, with a comment saying why.
 - **By default CI runs natively** ([decision](docs/decisions/0005-ci-runs-natively-by-default.md)), and a further job runs `just check` inside the devcontainer whenever `.devcontainer/` changes and once a week. That job is what verifies a devcontainer update.
 - **Where a native install would be hand-rolled, all of CI runs `just check` inside the devcontainer instead.**
 - **A tool pinned in `devcontainer.json` comes in as a feature,** from the first source that has it: the official features, the tool's own maintainers, `ghcr.io/nicoviii/devcontainer-features`, devcontainers-extra, and only then an unknown third party or a manual install.
