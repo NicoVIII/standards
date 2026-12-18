@@ -1,6 +1,6 @@
 # Repository setup
 
-Applies when creating a repository or changing its tooling: task runner, hooks, CI, devcontainer, dependency updates, releases, branch protection, security settings, licence, description.
+Applies when creating a repository or changing its tooling: task runner, hooks, CI, devcontainer, dependency updates, releases, branch protection, security settings, enabled features, licence, description.
 
 ## One gate
 
@@ -48,6 +48,11 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 - **No approval is required while the maintainer works alone.** An approval only a bypass can satisfy records a review that never happened.
 - **The required job's name stays stable across tool versions.** A name built from matrix values renames the check on every toolchain bump, and pull requests then wait on a check that no longer runs.
 - **Merged branches are deleted automatically.**
+
+## Features
+
+- **Discussions, the wiki and Projects are off unless the repository uses them.** Discussions count as used once a doc sends people to them.
+- **Anyone can open an issue, until outsiders misuse issues.** Then issue creation is limited to contributors.
 
 ## Security
 
