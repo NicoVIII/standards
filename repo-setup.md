@@ -57,7 +57,7 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 
 ## Description
 
-- **Every repository has a GitHub description: the README's opening sentence, cut to one line.** It says what the repository is or does for someone who has never seen it, and starts with neither "This project" nor "This repository".
+- **Every repository has a GitHub description: the README's opening sentence, cut to one line.**
 - **An experiment or a repository no longer maintained says so in its description.**
 - **A repository with a site or published docs links it in the website field.**
 
