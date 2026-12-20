@@ -38,6 +38,12 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 
 ## Releases
 
+- **Who decides by the version picks its scheme** ([decision](docs/decisions/0006-version-scheme-follows-the-audience.md)):
+  - **A library follows SemVer.**
+  - **An application that others operate follows SemVer from the operator's view.** Major means an upgrade needs a step beyond the usual one. A new feature or a reworked interface is minor.
+  - **A game or a desktop application carries a product version,** `major.minor.patch`. Major marks a stage in the product's life, minor brings content or features, patch only fixes. 1.0 is the first version its maintainer considers complete.
+  - **What is deployed continuously, with nobody choosing when to upgrade, carries no version:** the commit identifies it.
+- **A format that outlives one release, such as a save file, carries a version number of its own.** The release version never says whether old data still loads.
 - **The version is declared in exactly one file.**
 - **A release is a tag, pushed only on the maintainer's explicit go-ahead for that version,** never by automation. CI checks the tag against the declared version and the changelog section, publishes, and writes the release notes from that section.
 
