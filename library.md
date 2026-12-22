@@ -9,6 +9,6 @@ Applies to a repository that publishes a package other projects depend on, when 
 - **The lower bound rises only when the version it names reaches end of life, or when the package needs something only a newer version has.** The commit that raises it names which, and for the second, what is needed.
 - **Raising the lower bound is a breaking change,** released as one, with a changelog entry that names the new bound.
 
-## Not settled
+## Not settled — raise the trade-off, leave the call to the maintainer
 
 - **Testing at the lower bound.** CI that builds and tests only with the current toolchain cannot notice the package starting to need more than it declares. Testing at the bound catches that, at the cost of a second target or a lowest-versions resolution the ecosystem may not support natively.

@@ -7,8 +7,8 @@ Applies when filing, refining, labelling, or closing an issue, grooming a backlo
 - **Work is tracked in issues.** An issue holds its own state: open or closed, its milestone, its relations.
 - **Conversation that is not work yet, such as feedback or a proposal from outside, goes in Discussions where the repository has them.** Work agreed there is filed as an issue.
 - **A trivial fix is made, not filed.** Small nits are collected in one sweep issue.
-- **An issue holds work someone can start now.** Something that waits on an event is written where it will be read when the event happens, or is dropped.
-- **What the scope document lists as a non-goal is not filed.**
+- **An issue holds work someone can start now.** Something that waits on an event is written where it will be read when the event happens, or is dropped. Two kinds may wait: an issue blocked by another issue, and the issue deciding an experiment.
+- **What the repository lists as a non-goal is not filed** ([`documentation.md`](documentation.md#where-knowledge-lives) says where it does).
 
 ## What an issue says
 
