@@ -24,6 +24,7 @@ Applies when filing, refining, labelling, or closing an issue, grooming a backlo
 
 - **Every issue carries exactly one type label:** `bug` for observed wrong behaviour, `enhancement` for a new capability, `foundation` for enabler work — developer experience, code quality, de-risking other work — and `question` for a decision to make or something to work out, with nothing to implement yet.
 - **Other labels say where the work lands, never its type.** Their description starts with `Scope:`, and the repository's `AGENTS.md` says which type carries them.
+- **An issue a bot keeps open as a status page is not work and carries no type label.**
 
 ## Foundation scopes — experiment ([#15](https://github.com/NicoVIII/standards/issues/15))
 
