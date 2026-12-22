@@ -8,6 +8,10 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 - **Hooks and CI call `just` recipes and nothing else.** A new check is added to the `justfile`, never to a workflow or to the hook configuration.
 - **lefthook runs the pre-commit hook.** It runs only the checks the staged paths need, so a commit that touches no code stays instant.
 
+## Standards
+
+- **Every repository that holds code and is not archived takes in the standards as a submodule at `docs/standards/`** ([how](README.md#using-them-in-a-repository)).
+
 ## Toolchain
 
 - **Every tool version is stated in exactly one place.** A tool that one of the repository's package managers installs is pinned through that manager. Every other tool is pinned in `devcontainer.json`, to the exact patch version.
