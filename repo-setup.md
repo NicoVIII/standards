@@ -32,10 +32,6 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 - **An action is referenced by its full commit SHA, with its version in a trailing comment.** A tag can be moved to other code.
 - **A job that pull requests trigger holds no write permission.** What publishes runs in a job of its own, on pushes to the default branch or of a release tag only.
 
-## Agent instructions
-
-- **Agent instructions live in `AGENTS.md`, at the directory level they apply to.** No `CLAUDE.md` sits beside it.
-
 ## Releases
 
 - **Who decides by the version picks its scheme** ([decision](docs/decisions/0006-version-scheme-follows-the-audience.md)):

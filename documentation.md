@@ -9,6 +9,7 @@ Applies when deciding where a piece of knowledge gets written down, when writing
 - **`README.md`:** what it is, and how to install, run, and operate it, for a reader who has never seen the code. Working on it is one link to `CONTRIBUTING.md`.
 - **A README opens with one sentence that says what the repository is or does for someone who has never seen it.** It starts with neither "This project" nor "This repository".
 - **`CONTRIBUTING.md`:** setup, the checks, and how a change lands, for a contributor who is not the maintainer. A workflow the maintainer follows in every repository stays out. It is owed wherever there is a setup step or a check to run. Rationale, diagrams, and reference go to `docs/dev/`, which exists once there is something to put there.
+- **Agent instructions live in `AGENTS.md`, at the directory level they apply to.** No `CLAUDE.md` sits beside it.
 - **`AGENTS.md` is loaded every session, so it holds only what an agent would get wrong.** A rule earns its line if working in that directory without it would likely do damage and no check enforces it. The file is owed once one rule does. It keeps one sentence of why and links to the rest, and its links say when to read the target. It repeats nothing from `CONTRIBUTING.md`.
 - **A rule that a check enforces shrinks to naming the check.**
 
