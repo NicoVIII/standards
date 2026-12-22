@@ -20,6 +20,7 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 - **By default CI runs natively** ([decision](docs/decisions/0005-ci-runs-natively-by-default.md)), and a further job runs `just check` inside the devcontainer whenever `.devcontainer/` changes and once a week. That job is what verifies a devcontainer update.
 - **Where a native install would be hand-rolled, all of CI runs `just check` inside the devcontainer instead.**
 - **A tool pinned in `devcontainer.json` comes in as a feature,** from the first source that has it: the official features, the tool's own maintainers, `ghcr.io/nicoviii/devcontainer-features`, devcontainers-extra, and only then an unknown third party or a manual install.
+- **A language runtime may come from the base image instead,** where its official image is tagged with the exact version.
 - **`devcontainer-lock.json` is tracked,** and refreshed in the commit that changes a feature.
 
 ## Dependency updates
