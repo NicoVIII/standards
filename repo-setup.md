@@ -5,6 +5,8 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 ## One gate
 
 - **Once a repository has a check, `just` is the task runner, and `just check` runs every check it has.**
+- **Every language in the repository has a formatter, and a linter where a good one exists.** `just check` runs both and fails on unformatted code.
+- **A rule in these standards that the linter can check is turned on there.**
 - **Hooks and CI call `just` recipes and nothing else.** A new check is added to the `justfile`, never to a workflow or to the hook configuration.
 - **lefthook runs the pre-commit hook.** It runs only the checks the staged paths need, so a commit that touches no code stays instant.
 
