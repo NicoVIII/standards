@@ -22,6 +22,7 @@ A change to a standard, to an index line naming one, or to a skill that points a
 ## Where a rule goes
 
 - **The schema and migration rules sit in `server-backend.md`** because only backends have had databases so far. The day a project without a backend gets a database, they become a standard of their own.
+- **A language-specific rule goes under its language in `code-style.md`.** With its third rule, a language moves to a standard of its own, and the others stay. Only a choice the language's official guidelines leave open gets a rule.
 - **Rules are harvested from practice that held:** tcg-card-collector's `AGENTS.md` files, `.claude/skills/` and `docs/decisions/`, and the other repositories under [NicoVIII](https://github.com/NicoVIII?tab=repositories).
 
 ## Landing a change

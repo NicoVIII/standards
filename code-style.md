@@ -11,3 +11,10 @@ Applies when writing or reviewing code — in any language.
 - **Functions are small, composable, and single-purpose.** A comment that announces what the next block does is the trigger to extract that block as a named function. Skip the extraction only where it would reduce clarity: a helper that needs many parameters threaded through, or a one-shot block that adds pure indirection.
 - **A file reads top-down: every definition references only what is defined above it.** Circular dependencies are the only exception.
 - **A comment explains why, never what.** What a reader could infer from types and names is cut. Prose is warranted in three places: doc comments on public APIs, seams where the signature cannot express the contract, and short orientation labels in a long function.
+- **Naming follows the official guidelines of the language and its ecosystem,** even where that makes two repositories name the same thing differently. Where they leave a choice open, a repository makes it once and keeps to it.
+
+## Language-specific
+
+### TypeScript
+
+- **In the core, a missing value is `undefined`, never `null`.** `null` appears only where an interface the code does not own requires it, and is converted at that boundary.
