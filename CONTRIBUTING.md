@@ -2,9 +2,15 @@
 
 What changing a standard takes beyond writing it. How a rule is written is in [README § Writing a standard](README.md#writing-a-standard). The reasons behind each rule are in its commit message, and in `docs/decisions/` where one earned a record.
 
+## Setup
+
+Open the repository in its devcontainer, which brings the tools and installs the pre-commit hook. Outside it, install the versions pinned in `.devcontainer/devcontainer.json` and run `lefthook install`.
+
 ## Checking a change
 
-A change to a standard, to an index line naming one, or to a skill that points at one is checked by watching sessions use it. No tool can check it.
+`just check` fails on a relative link to a missing file or heading. The pre-commit hook and CI run it too. It does not see a link into this repository from another one, such as a skill that names a section here, nor an anchor that is wrong only in its case.
+
+What a rule does is checked by watching sessions use it: a change to a standard, to an index line naming one, or to a skill that points at one. No tool can check that.
 
 - **Run fresh headless sessions on a weaker model, each in a throwaway clone of another repository, with a task that names no standard.** Then read each transcript for what it opened. The closing comment of [#8](https://github.com/NicoVIII/standards/issues/8) has the commands. Those of [#2](https://github.com/NicoVIII/standards/issues/2), [#3](https://github.com/NicoVIII/standards/issues/3) and [#5](https://github.com/NicoVIII/standards/issues/5) have more results.
 - **Run a baseline on the same task first.** One run proves little: a baseline once opened no standard at all.

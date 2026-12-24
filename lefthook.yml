@@ -1,0 +1,5 @@
+pre-commit:
+  jobs:
+    # No glob: renaming or deleting any file can break a link to it.
+    - name: links
+      run: just links

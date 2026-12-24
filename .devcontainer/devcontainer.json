@@ -1,0 +1,12 @@
+{
+	"name": "Standards",
+	"image": "mcr.microsoft.com/devcontainers/base:debian13",
+	// CI runs in this container, so these versions are its versions too.
+	"features": {
+		"ghcr.io/nicoviii/devcontainer-features/just:0": { "version": "1.59.0" },
+		"ghcr.io/nicoviii/devcontainer-features/lefthook:0": { "version": "2.3.3" },
+		"ghcr.io/nicoviii/devcontainer-features/lychee:0": { "version": "0.24.2" }
+	},
+	// Git refuses a checkout owned by another user, as it is on a CI runner.
+	"postCreateCommand": "git config --global --add safe.directory ${containerWorkspaceFolder} && lefthook install"
+}
