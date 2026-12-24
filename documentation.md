@@ -15,7 +15,7 @@ Applies when deciding where a piece of knowledge gets written down, when writing
 
 ## README badges — experiment ([#10](https://github.com/NicoVIII/standards/issues/10))
 
-- **Only a public library or a public released application carries badges.** Every other repository carries none.
+- **Only a public library published to a language's package registry, or a public released application, carries badges.** Every other repository carries none.
 - **A library carries the registry version of each package it publishes.** In a repository of several packages, each package's own README carries its badge, because that is the README the registry renders. The root README may list them all.
 - **A released application carries its latest GitHub release and that release's date.**
 - **No badge for CI status, licence or last commit.** The repository page already shows each of them beside the README. CI status also serves contributors, not users.
