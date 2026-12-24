@@ -25,12 +25,18 @@ Applies when writing, placing, or reviewing tests, deciding whether a change nee
 - **Owed tests are grouped by what they cover, unit tests by where their subject lives** ([decision](docs/decisions/0001-two-axis-test-layout.md)).
 - **A unit test is findable from its subject by path:** beside it where the toolchain allows, at the mirrored path otherwise.
 - **An empty directory for an owed test stays, as a marker of the debt.** A directory for unit tests is never created ahead of its first test.
+- **Builders and setup helpers live beside the tests that use them,** and move to a shared test-support location once a second group of tests needs them.
 - **Selective runs go on tags, never into directory names.**
 
 ## How a test reads
 
 - Mark arrange, act, and assert.
-- Setup lives in named helpers, so the body shows only what the test is about.
+- **The body shows everything the outcome depends on, and nothing else.** A value the assertion relies on is set in the test, even where it equals a helper's default.
+- **Test data comes from builders.** Called bare, a builder returns a valid object with sensible defaults. The test sets the properties it is about, by name, and no others.
+- **Bootstrapping lives in shared helpers,** so a changed constructor or startup sequence is fixed in one place, not in every test.
+- **Helpers are named in the domain's terms, not by their mechanics.** One that needs flags to serve its callers is split.
+- **Share the code that builds state, never the state.** Each test gets a fresh instance. Only expensive infrastructure is shared, and what one test leaves in it never reaches another.
+- **Setup that runs implicitly, such as a before-each hook or a base class, is for infrastructure only.** The facts of the case are arranged in the body.
 
 ## Verifying by hand
 
