@@ -34,7 +34,7 @@ What a repository does differently is stated in its own `AGENTS.md`, never in a 
 Checking a change, and what is known about how sessions find a standard, is in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 - A rule states what to do. Keep a purpose clause only where the rule would be misapplied without it.
-- Rationale goes in a decision record, linked from the rule.
+- Rationale goes in a decision record, linked from the rule as "decision in the standards": a session otherwise looks for it in the project it works on.
 - State the rule without an example unless it cannot be stated otherwise: an example gets read as the rule's scope.
 - Write only what departs from what a capable reader does unprompted.
 - Each rule has one home. Don't restate another standard.

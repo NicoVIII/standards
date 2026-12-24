@@ -22,7 +22,7 @@ Applies when writing, placing, or reviewing tests, deciding whether a change nee
 
 ## Where tests live
 
-- **Owed tests are grouped by what they cover, unit tests by where their subject lives** ([decision](docs/decisions/0001-two-axis-test-layout.md)).
+- **Owed tests are grouped by what they cover, unit tests by where their subject lives** ([decision in the standards](docs/decisions/0001-two-axis-test-layout.md)).
 - **A unit test is findable from its subject by path:** beside it where the toolchain allows, at the mirrored path otherwise.
 - **An empty directory for an owed test stays, as a marker of the debt.** A directory for unit tests is never created ahead of its first test.
 - **Builders and setup helpers live beside the tests that use them,** and move to a shared test-support location once a second group of tests needs them.

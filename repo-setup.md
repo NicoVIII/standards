@@ -19,7 +19,7 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 - **Every tool version is stated in exactly one place.** A tool that one of the repository's package managers installs is pinned through that manager. Every other tool is pinned in `devcontainer.json`, to the exact patch version.
 - **CI takes its tool versions from those same places.** No workflow states a version of its own, except where an action runs its tool at a version only its own input can set: the workflow states it once, with a comment saying why.
 - **Native CI reads the versions in `devcontainer.json` with the `NicoVIII/actions/read-versions` action,** never with a step of its own.
-- **By default CI runs natively** ([decision](docs/decisions/0005-ci-runs-natively-by-default.md)), and a further job runs `just check` inside the devcontainer whenever `.devcontainer/` changes and once a week. That job is what verifies a devcontainer update.
+- **By default CI runs natively** ([decision in the standards](docs/decisions/0005-ci-runs-natively-by-default.md)), and a further job runs `just check` inside the devcontainer whenever `.devcontainer/` changes and once a week. That job is what verifies a devcontainer update.
 - **Where a native install would be hand-rolled, all of CI runs `just check` inside the devcontainer instead.**
 - **A tool pinned in `devcontainer.json` comes in as a feature,** from the first source that has it: the official features, the tool's own maintainers, `ghcr.io/nicoviii/devcontainer-features`, devcontainers-extra, and only then an unknown third party or a manual install.
 - **A language runtime may come from the base image instead,** where its official image is tagged with the exact version.
@@ -42,7 +42,7 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 
 ## Releases
 
-- **Who decides by the version picks its scheme** ([decision](docs/decisions/0006-version-scheme-follows-the-audience.md)):
+- **Who decides by the version picks its scheme** ([decision in the standards](docs/decisions/0006-version-scheme-follows-the-audience.md)):
   - **A library follows SemVer.**
   - **An application that others operate follows SemVer from the operator's view.** Major means an upgrade needs a step beyond the usual one. A new feature or a reworked interface is minor.
   - **A game or a desktop application carries a product version,** `major.minor.patch`. Major marks a stage in the product's life, minor brings content or features, patch only fixes. 1.0 is the first version its maintainer considers complete.
