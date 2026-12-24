@@ -16,8 +16,9 @@ What a rule does is checked by watching sessions use it: a change to a standard,
 - **Run a baseline on the same task first.** One run proves little: a baseline once opened no standard at all.
 - **Sessions read standards with `cat`,** often as `cd …/standards && cat a.md b.md`, so a filter for full paths misses them.
 - **Headless mode denies most shell commands.** Judge what was read and drafted, not whether the task finished.
+- **Allow reading the standards explicitly, and keep the clones outside `~/.claude`.** Otherwise the reads are denied and the run looks like a session that ignored the standard.
 - **Deny issue writes explicitly** before a run that might file one.
-- **In a repository that does not conform yet, a session follows the repository** ([#9](https://github.com/NicoVIII/standards/issues/9)). Pick the clone with that in mind.
+- **In a repository that does not conform yet, a session may follow the repository and name the gap** ([README § Using them in a repository](README.md#using-them-in-a-repository)). That is the rule working, not a standard ignored.
 
 ## How a session meets a standard
 

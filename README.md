@@ -20,7 +20,12 @@ Only in a repository that fits:
 
 ## Using them in a repository
 
-Nothing here loads by itself. A repository takes this one in as a git submodule at `docs/standards/`; [`repo-setup.md`](repo-setup.md#standards) says which ones do. The submodule fixes the version the repository conforms to and reaches people and sessions without a copy of their own. The pin moves only together with an audit of the repository against the version it moves to, with the gaps filed as issues. The pin therefore records the version the repository was last audited against. A Dependabot pull request for the submodule is not merged; it signals that an audit is due. Where it is taken in, the repository's `AGENTS.md` lists the standards that apply to it, each with the work it is read before. The list opens by saying that a task usually falls under several standards and that every one whose work it includes is read before starting: a session otherwise reads the one its task names most narrowly and stops. Where that folder is empty, `git submodule update --init` fills it.
+Nothing here loads by itself. A repository takes this one in as a git submodule at `docs/standards/`; [`repo-setup.md`](repo-setup.md#standards) says which ones do. The submodule fixes the version the repository conforms to and reaches people and sessions without a copy of their own. The pin moves only together with an audit of the repository against the version it moves to, with the gaps filed as issues. The pin therefore records the version the repository was last audited against. A Dependabot pull request for the submodule is not merged; it signals that an audit is due. Where that folder is empty, `git submodule update --init` fills it.
+
+Where it is taken in, the repository's `AGENTS.md` lists the standards that apply to it, each with the work it is read before. The list opens with two rules, stated there in full because nothing makes a session open this README:
+
+- **A task usually falls under several standards, and every one whose work it includes is read before starting.** A session otherwise reads the one its task names most narrowly and stops.
+- **Where the repository falls short of a standard and has not declared that as deliberate, what a change adds follows the standard as far as it can on its own.** Where that would take structure the repository lacks, or moving existing code, the change follows the repository and the session names the gap in its answer. The task is not widened to close it.
 
 What a repository does differently is stated in its own `AGENTS.md`, never in a changed copy of a standard.
 
