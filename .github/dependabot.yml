@@ -1,16 +1,6 @@
 version: 2
 updates:
-  - package-ecosystem: github-actions
-    directory: /
-    schedule:
-      interval: weekly
-    cooldown:
-      default-days: 7
-    groups:
-      github-actions:
-        update-types: [minor, patch]
-
-  # Moves the features, not the tool versions they install (#13).
+  # Everything else is Renovate's, see renovate.json. It cannot refresh devcontainer-lock.json.
   - package-ecosystem: devcontainers
     directory: /
     schedule:
