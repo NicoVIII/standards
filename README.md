@@ -20,7 +20,7 @@ Only in a repository that fits:
 
 ## Using them in a repository
 
-Nothing here loads by itself. A repository takes this one in as a git submodule at `docs/standards/`; [`repo-setup.md`](repo-setup.md#standards) says which ones do. The submodule fixes the version the repository conforms to and reaches people and sessions without a copy of their own. The pin moves only together with an audit of the repository against the version it moves to, with the gaps filed as issues. The pin therefore records the version the repository was last audited against. A Dependabot pull request for the submodule is not merged; it signals that an audit is due. Where that folder is empty, `git submodule update --init` fills it.
+Nothing here loads by itself. A repository takes this one in as a git submodule at `docs/standards/`; [`repo-setup.md`](repo-setup.md#standards) says which ones do. The submodule fixes the version the repository conforms to and reaches people and sessions without a copy of their own. The pin moves only together with an audit of the repository against the version it moves to, with the gaps filed as issues. The pin therefore records the version the repository was last audited against. An update pull request for the submodule is not merged; it signals that an audit is due. Where that folder is empty, `git submodule update --init` fills it.
 
 Where it is taken in, the repository's `AGENTS.md` lists the standards that apply to it, each with the work it is read before. The list opens with two rules, stated there in full because nothing makes a session open this README:
 

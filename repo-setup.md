@@ -24,16 +24,20 @@ Applies when creating a repository or changing its tooling: task runner, hooks, 
 - **Where a native install would be hand-rolled, all of CI runs `just check` inside the devcontainer instead.**
 - **A tool pinned in `devcontainer.json` comes in as a feature,** from the first source that has it: the official features, the tool's own maintainers, `ghcr.io/nicoviii/devcontainer-features`, devcontainers-extra, and only then an unknown third party or a manual install.
 - **A language runtime may come from the base image instead,** where its official image is tagged with the exact version.
+- **A tool version in `devcontainer.json` carries a `// renovate: datasource=… depName=…` comment directly above it.** Without one it gets no updates, and nothing reports that. Only the base image and the official `node`, `go`, `python` and `ruby` features need none.
 - **`devcontainer-lock.json` is tracked,** and refreshed in the commit that changes a feature.
 
 ## Dependency updates
 
-- **Dependabot watches every ecosystem the repository has,** its GitHub Actions and its devcontainer features included.
+- **Renovate, run as its hosted app, updates every ecosystem the repository has except devcontainer features** ([decision in the standards](docs/decisions/0008-renovate-proposes-version-updates.md)). `renovate.json` extends the preset [`NicoVIII/renovate-config`](https://github.com/NicoVIII/renovate-config), which sets the schedule, the groups and the waiting time below. Beside that it holds only what is particular to the repository.
+- **Dependabot updates devcontainer features,** and `dependabot.yml` lists no other ecosystem.
 - **Each ecosystem groups its minor and patch updates.** Majors stay ungrouped, one pull request each. Weekly.
 - **Packages that only work at matching versions get a group of their own,** majors included.
-- **Every ecosystem waits 7 days before proposing a version** (`cooldown` with `default-days: 7`), so that a compromised release has time to be noticed.
+- **Every ecosystem waits 7 days before proposing a version** (in `dependabot.yml`: `cooldown` with `default-days: 7`), so that a compromised release has time to be noticed.
+- **A lockfile refresh does not wait, so its release dates are checked by hand.** It is merged once every version it brings in is 7 days old. The bot can update the pull request in the meantime, so the check is made on the diff that is merged.
 - **Dependabot alerts and security updates are enabled,** so that the fix for a known vulnerability skips the cooldown.
 - **A bump lands on green CI only where the test suite exercises what was bumped.** Anything else is verified by hand first.
+- **A pull request that widens a version range is green for the new version only if the lockfile moved to it.** Otherwise CI tested the old one.
 
 ## Workflows
 
