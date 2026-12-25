@@ -8,6 +8,7 @@ Applies when designing, changing, or reviewing module structure, domain types, b
 - **Organise by feature slice, never by layer.** The core/shell split sits inside each slice.
 - **Make illegal states unrepresentable.** Use sum types wherever a boolean flag, an optional field, or a string would encode an invariant the type system can hold.
 - **Parse, don't validate.** Check once at the boundary into a type that is correct by construction. Nothing downstream validates again.
+- **A constructor that changes the value it is given says so in its name.** The plain constructor keeps the value or rejects it with an error value. `parse` may also normalise how raw input is written, but not replace what it says. Adjusting is only for input the domain accepts, never a way around rejecting an invalid one.
 - **Enforce each invariant on the narrowest type whose own data decides it and that it holds for wherever the type is used.** An invariant that holds only in one context belongs to the type that models that context.
 - **Newtypes over primitives and general-purpose library types for domain values**, opaque where the language allows. A comment that keeps explaining how to read a value is the sign that a type is missing.
 - **Errors are values.** Expected failures are result types, propagated and never unwrapped and rethrown. Exceptions are for what the program cannot continue from. Where a dependency throws, map it to a value once, at that boundary.
